@@ -17,34 +17,50 @@ I'm particularly interested in combining my development skills with my knowledge
 
 ### 🛠️ Tech Stack & Tools
 
+
 **💻 Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" height="45" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" height="45" />
+</p>
 
 **🎨 Front-End Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,figma](https://skillicons.dev/icons?i=react,figma)" height="45" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,figma" height="45" />
+</p>
 
 **📊 Data Analysis & Visualization**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge\&logo=python\&logoColor=white)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+**📈 Statistics & Mathematics**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Descriptive_Statistics-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Probability-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Statistical_Analysis-008080?style=for-the-badge" />
+</p>
 
 **🤖 Machine Learning & Deep Learning**
 
-\<p>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://skillicons.dev/icons?i=tensorflow](https://skillicons.dev/icons?i=tensorflow)" height="40" />   \<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" /> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+</p>
 
 **⚙️ Development Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" height="45" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" height="45" />
+</p>
 
 ### 🌱 What I'm Currently Exploring
 
